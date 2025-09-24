@@ -1,0 +1,563 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #48B3AF;
+    overflow: hidden;
+}
+
+/* for all content */
+.container {
+    display: flex;
+    height: 750px;
+}
+
+/* for ul and li  */
+.menu {
+    background: rgb(255, 255, 255);
+    margin-left: 10px;
+    border-radius: 20px;
+    margin-top: 10px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    h3 {
+        margin-top: 50px;
+        margin: 20px;
+    }
+
+    ul li {
+        list-style: none;
+        margin-bottom: 5px;
+        height: 40px;
+        display: flex;
+        width: 100%;
+        padding-top: 7px;
+        cursor: pointer;
+        input {
+            margin-left: 0;
+        }
+
+    }
+
+    .home li:hover {
+        background: #e1e0e0;
+        font-size: 1.2rem;
+        transition: 0.1s;
+    }
+
+    h3,
+    ul,
+    h2,
+    group1,
+    group2,
+    input {
+        margin-left: 20px;
+    }
+}
+
+/* for checkbox */
+.red-check {
+    accent-color: red;
+}
+
+.blue-check {
+    accent-color: blue;
+}
+
+.green-check {
+    accent-color: green;
+}
+
+/* group part */
+.menu h2 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.group {
+    display: flex;
+
+}
+
+.group1,
+.group2 {
+
+    border-radius: 7px;
+    text-align: center;
+    padding: 5px;
+}
+
+.group1 img,
+.group2 img {
+
+    width: 150px;
+    background: grey;
+    border-radius: 7px;
+    height: 150px;
+}
+
+/* for create list */
+.create-list-btn {
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    justify-content: space-between;
+    width: 300px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.key {
+    border: 1px solid #ccc;
+    background: #fff;
+    padding: 2px 6px;
+    border-radius: 30px;
+    font-size: 12px;
+    padding: 5px 10px;
+}
+
+/* form main left */
+.head-content {
+    display: flex;
+    margin-top: 35px;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    cursor: pointer;
+
+    h3 {
+        font-size: 2.5rem;
+        color: #ffffff;
+
+        img {
+            width: 50px;
+        }
+    }
+
+    p {
+        font-size: 1.5rem;
+        color: #ffffff;
+        font-weight: bold;
+    }
+}
+
+.ham-button {
+    display: flex;
+    gap: 5px;
+
+    #sel,
+    .ham-button2 {
+        background: white;
+        border-radius: 10px;
+        padding: 10px;
+        height: 40px;
+
+    }
+
+    .ham-button2 {
+        text-align: center;
+    }
+}
+
+#sel {
+    width: 150px;
+    border: none;
+    background: none;
+    margin-right: 5px;
+    border-radius: 3px;
+    font-size: large;
+    padding: 15px;
+}
+
+/* to do  content */
+.maincontent {
+    width: 100%;
+    padding: 0 100px;
+}
+
+
+h2 {
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #2a2a2a;
+    border-radius: 25px;
+    padding: 8px 15px;
+    width: 450px;
+    max-width: 90%;
+    bottom: 20px;
+    display: flex;
+    position: fixed;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.search-box input {
+    flex: 1;
+    background: none;
+    border: none;
+    outline: none;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    padding: 8px;
+
+}
+
+#openmodal {
+    margin-top: 10px;
+}
+
+.icon {
+    color: #bbb;
+    cursor: pointer;
+    margin-left: 10px;
+    width: 25px;
+    height: 25px;
+}
+
+
+
+
+
+.done-check {
+    appearance: none;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #555;
+    border-radius: 6px;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+    margin-right: 5px;
+
+}
+
+.done-check:checked {
+    background: #4CAF50;
+    border-color: #4CAF50;
+}
+
+.done-check::after {
+    content: "";
+    position: absolute;
+    left: 7px;
+    top: 3px;
+    width: 6px;
+    height: 12px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg) scale(0.5);
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.done-check:checked::after {
+    opacity: 1;
+    transform: rotate(45deg) scale(1);
+}
+
+#todobox li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background-color: #e1e0e0;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    list-style: none;
+}
+
+#todobox li .task-text {
+    flex: 1;
+}
+
+#todobox li i {
+    cursor: pointer;
+}
+
+.done .task-text {
+    text-decoration: line-through red;
+}
+
+
+
+
+
+.modal {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    position: fixed;
+    z-index: -1;
+    /* transition: 0.3s ease-in; */
+}
+
+.modal.open {
+    opacity: 1;
+    z-index: 999;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+}
+
+.modal-inner {
+    background: #ffffff;
+    width: 350px;
+    height: 370px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+
+
+    h2 {
+        margin-top: 10px;
+        color: rgb(0, 0, 0);
+        justify-content: space-between;
+        font-weight: bold;
+    }
+
+    button {
+        width: 100%;
+        height: 50px;
+        border-radius: 5px;
+        background: rgb(70, 108, 225);
+        color: rgb(255, 255, 255);
+        font-size: 1.5rem;
+        cursor: pointer;
+        font-weight: bold;
+    }
+
+    .next {
+        margin-right: 20px;
+    }
+
+    button:hover {
+        background: rgb(25, 25, 25);
+        color: greenyellow;
+
+    }
+
+    input {
+
+        color: rgb(0, 0, 0);
+        margin-bottom: 10px;
+        width: 80%;
+        border-radius: 4px;
+        background: none;
+        border: 2px solid black;
+        outline: none;
+    }
+
+    input:focus {
+        border-color: rgb(0, 60, 255);
+        box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+    }
+}
+
+
+.textarea {
+    height: 60px;
+}
+
+
+.next {
+    margin-left: 20px;
+    margin-top: 20px;
+}
+
+
+.modal-head {
+    background: #A1C2BD;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+    height: 60px;
+    margin-bottom: 10px;
+
+    h2 {
+        margin-left: 20px;
+        margin-top: 15px;
+    }
+}
+
+.modal-head i {
+    margin-top: 20px;
+    margin-right: 10px;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+
+}
+
+.lab {
+    display: flex;
+    color: black;
+    margin-left: 20px;
+
+}
+
+.date-time-main{
+    color: black;
+    display: flex;
+margin: 0 20px;
+right: 20px;
+width: 170px;
+margin-top: 5px;
+}
+.cat-option{
+    width: 150px;
+    height: 40px;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-left: 5px;
+}
+.time-date{
+    border-radius: 5px;
+    font-size: 1.1rem;
+    border: none;
+}
+#input1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 20px 0 20px;
+
+}
+
+/* modal 2 */
+.modalhead {
+    background: #2b2b2b;
+
+    h2 {
+        color: white;
+    }
+}
+
+#viewModal .modal-inner {
+    background: #6a8f7f;
+    min-height: 200px;
+    width: 330px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-body {
+    overflow-wrap: break-word;
+}
+
+#viewModal .modal-body h3 {
+    margin-bottom: 10px;
+    color: #000000;
+    text-align: center;
+    width: 330px;
+}
+
+
+#viewModal .modal-body p {
+    font-size: 14px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.task-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+}
+
+.task-header input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+.task-header .task-text {
+    flex-grow: 1;
+    cursor: pointer;
+}
+
+.task-header i {
+    color: #000000;
+    cursor: pointer;
+    font-size: 1.5rem;
+    transition: transform 0.2s;
+}
+
+.task-header i:hover {
+    transform: scale(1.2);
+}
+
+@media (width <=460px) {
+    body {
+        overflow: hidden;
+    }
+
+    .ham-button1 {
+        display: none;
+    }
+
+    .ham-button2 {
+        left: 20px;
+        position: absolute;
+    }
+
+    .search-box {
+        left: 25px;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .head-content {
+        h3 {
+            font-size: 1.5rem;
+        }
+
+        P {
+            font-size: 1rem;
+        }
+    }
+}
+
+
+.input2{
+    margin: 0 20px;
+width: 100%;
+}
+
+    #editTitle {
+     height: 30px;
+        color: rgb(0, 0, 0);
+        margin-bottom: 10px;
+        border-radius: 4px;
+        background: none;
+        border: 2px solid black;
+        outline: none;
+    
+    }
+
+    input:focus {
+        border-color: rgb(0, 60, 255);
+        box-shadow: 0 0 5px rgba(30, 144, 255, 0.3);
+    }
+
+#editDate{
+  height: 30px;
+}
+.input-desc{
+    height: 50px;
+    padding: 0;
+}

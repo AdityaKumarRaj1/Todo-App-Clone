@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="container">
+
+
+
+
+
+
+
+    <div class="menu">
+      <h3>private</h3>
+      <ul class="home">
+        <li>🏡&nbsp;Home</li>
+        <li><input type="checkbox" class="red-check done-check">Completed</li>
+        <li><input type="checkbox" class="blue-check done-check">Personal</li>
+        <li><input type="checkbox" class="green-check done-check">Work</li>
+        <li>💪&nbsp; Diet</li>
+        <li>📚&nbsp; List of Books</li>
+        <li>🚗&nbsp; Road trip list</li>
+      </ul>
+      <div class="create-list-btn">
+        <div>
+          <span>➕</span>
+          <span>Create new list</span>
+        </div>
+        <div class="shortcut">
+          <span class="key">⌘</span>
+          <span class="key">L</span>
+        </div>
+      </div>
+      <h2>Groups</h2>
+      <div class="group">
+
+        <div class="group1"><img src="images/five.jpg" alt="">
+          <h5>Mobal Projects</h5>
+          <p>5 People</p>
+        </div>
+
+        <div class="group2"><img src="images/four.jpg" alt="">
+          <h5>Future Projects</h5>
+          <p>4 People</p>
+        </div>
+      </div>
+      <div class="create-list-btn">
+        <div>
+          <span>➕</span>
+          <span>Create new list</span>
+        </div>
+        <div class="shortcut">
+          <span class="key">⌘</span>
+          <span class="key">L</span>
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+
+    <div class="maincontent">
+
+      <div class="head-content">
+        <div>
+          <h3>Good Morning, Aditya ! 👋</h3>
+          <p>Today, Tue 23 sep 2025</p>
+        </div>
+
+        <div class="ham-button">
+          <div class="ham-button1"><select name="Today" id="sel">
+              <option value="Today">📅 Today</option>
+              <option value="Yesterday">🕒 Yesterday</option>
+              <option value="One week">One Week </option>
+              <option value="Months">Months</option>
+            </select></div>
+          <div class="ham-button2"><i class="fa-solid fa-bars"></i></div>
+        </div>
+      </div>
+      <div class="to-do-content">
+        <ul id="todobox">
+        </ul>
+      </div>
+
+
+      <!-- modal -->
+      <div class="search-box">
+        <i class="fa fa-plus icon" id="openmodal"></i>
+
+        <div class="modal" id="modal">
+          <div class="modal-inner">
+
+            <div class="modal-head">
+              <h2>Create a new task</h2>
+              <i class="fa-solid fa-xmark" id="closemodal"></i>
+            </div>
+
+            <div>
+              <label class="lab">Enter your title here</label>
+              <div id="input1">
+                <input placeholder="Give your tittle name">
+              </div>
+
+            </div>
+
+            <div>
+              <label class="lab"> Description</label>
+              <div id="input1"><input type="textarea" placeholder="write the description" class="textarea"></div>
+            </div>
+
+            <div class="date-time-main">
+              <input type="date" class="date-time">
+              <select name="category" class="cat-option">
+                <option value="Category">Category</option>
+                <option value="Personal">🙎‍♂️Personal</option>
+                <option value="Work">💼Work</option>
+                <option value="Diet">💪Diet</option>
+                <option value="List of books">📚List of Books</option>
+                <option value="Road trip list">🚗Road trip list</option>
+                <select>
+            </div>
+            <div class="next">
+              <button id="nextmodal">Submit</button>
+            </div>
+          </div>
+
+        </div>
+
+        <input type="text" autofocus autocomplete="off" placeholder="Create your Todo" id="item" disabled>
+        <img src="images/logoimg.png" alt="" class="icon">
+      </div>
+
+
+    </div>
+
+  </div>
+  <!-- modal 2 -->
+  <div class="modal" id="viewModal">
+    <div class="modal-inner">
+      <div class="modal-head modalhead">
+        <h2>Task Details</h2>
+        <i class="fa-solid fa-xmark" id="closeView"></i>
+      </div>
+      <div class="modal-body">
+        <h3 id="viewTitle"></h3>
+        <p id="viewDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit Modal -->
+  <div class="modal" id="editModal">
+    <div class="modal-inner inner2">
+
+      <div class="modal-head">
+        <h2>Edit task</h2>
+        <i class="fa-solid fa-xmark" id="closeEdit"></i>
+      </div>
+
+      <div>
+        <label class="lab">Enter your title here</label>
+          <input placeholder="Give your tittle name" id="editTitle" class="input2">
+     
+      </div>
+
+      <div>
+        <label class="lab"> Description</label>
+        <input type="textarea" placeholder="write the description" class="input2 input-desc" id="editDesc">
+      </div>
+
+      <div class="date-time-main">
+        <input type="date" class="date-time" id="editDate">
+        <!-- for catego -->
+        <select name="category" class="cat-option">
+          <option value="Category">Category</option>
+          <option value="Personal">🙎‍♂️Personal</option>
+          <option value="Work">💼Work</option>
+          <option value="Diet">💪Diet</option>
+          <option value="List of books">📚List of Books</option>
+          <option value="Road trip list">🚗Road trip list</option>
+          <select>
+      </div>
+      <div class="next">
+        <button id="saveEdit">Submit</button>
+      </div>
+    </div>
+
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+
+</html>
