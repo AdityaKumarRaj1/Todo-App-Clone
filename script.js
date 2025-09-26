@@ -7,15 +7,25 @@ let activeFilter = "All";
 function saveTasks() {
   localStorage.setItem("tasks", JSON.stringify(tasks));
 }
+// edited file
 
 function renderTasks() {
   todobox.innerHTML = "";
+
   tasks.forEach((t, index) => {
-    if (activeFilter === "All" || t.category === activeFilter) {
+    if (activeFilter === "All") {
+      addToDo(t.title, t.description, t.done, t.date, index, t.category);
+    } 
+    else if (activeFilter === "Completed" && t.done) {
+      addToDo(t.title, t.description, t.done, t.date, index, t.category);
+    } 
+    else if (activeFilter === t.category) {
+      // ✅ Show tasks in their category regardless of done/undone
       addToDo(t.title, t.description, t.done, t.date, index, t.category);
     }
   });
 }
+
 
 function getToday() {
   const today = new Date();
